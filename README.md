@@ -284,6 +284,7 @@ All personas in this repository are community-created with best effort made to e
 - [Model Context Protocol](https://modelcontextprotocol.io/) - Official MCP documentation and server registry
 - [Smithery Registry](https://smithery.ai/servers) - Curated registry of MCP servers
 - [NPM Registry](https://www.npmjs.com/search?q=mcp%20server) - Published MCP server packages
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Related Projects
 - [Hypertool MCP](https://github.com/toolprint/hypertool-mcp) - Persona installation and management tool
